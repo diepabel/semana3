@@ -1,0 +1,10 @@
+RESULTADOS MODELOS
+MAE: 71.37
+RMSE: 109.28
+R2: 0.9997
+Modelo: RandomForest (sklearn)
+
+Pronóstico ARIMA (3 meses):
+2026-01: 340282.80
+2026-02: 353607.58
+2026-03: 349518.89
